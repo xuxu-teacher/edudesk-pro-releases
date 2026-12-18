@@ -1,12 +1,11 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "release_date": "2026-12-18",
   "changelog": [
-    "Phân loại và đổi tên tài liệu chạy offline, không tốn phí (tự xếp được khoảng 93% số file)",
-    "Phân tích nhanh hơn rất nhiều: các lần sau chỉ vài chục giây nhờ bộ nhớ đệm",
-    "AI tắt mặc định; nếu bật, AI chỉ xử lý phần file khó còn lại (vừa với gói miễn phí)",
-    "File chưa chắc chắn được đưa vào mục \"Cần kiểm tra tay\", không tự di chuyển"
+    "Bảng phân loại: thêm nút Xóa từng file và \"Xóa các file đã chọn\" cho tài liệu không dùng nữa (vào Thùng rác tạm, Hoàn tác được)",
+    "Thêm nút \"Mở file\" (Word/PDF) và mở thư mục trên từng dòng để kiểm tra tay",
+    "Hoàn tác lượt xóa ngay tại chỗ, không phải quét lại"
   ],
-  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.1/EduDeskPro_Setup.exe",
-  "sha256": "7d76ae9c2db539f964e5fce22c3dd5bce8814898043bee057448163e7675f412"
+  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.2/EduDeskPro_Setup.exe",
+  "sha256": "3028438cb0b6949387104be4520c91a52ddb9801c10dc96caa186211426c379a"
 }
