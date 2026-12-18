@@ -1,13 +1,12 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "release_date": "2026-12-18",
   "changelog": [
-    "Phân hệ mới: Dọn Dẹp & Phân Loại tài liệu (xóa vào Thùng rác tạm, Hoàn tác được hoàn toàn)",
-    "Tự động kiểm tra và cập nhật phiên bản mới ngay trong ứng dụng",
-    "Quét file trùng nhanh hơn",
-    "Tổng hợp Bài tập từ Thư mục theo FILE MẪU",
-    "Cài đặt không cần quyền Admin, dữ liệu cũ luôn được giữ nguyên"
+    "Phân loại và đổi tên tài liệu chạy offline, không tốn phí (tự xếp được khoảng 93% số file)",
+    "Phân tích nhanh hơn rất nhiều: các lần sau chỉ vài chục giây nhờ bộ nhớ đệm",
+    "AI tắt mặc định; nếu bật, AI chỉ xử lý phần file khó còn lại (vừa với gói miễn phí)",
+    "File chưa chắc chắn được đưa vào mục \"Cần kiểm tra tay\", không tự di chuyển"
   ],
-  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.0/EduDeskPro_Setup.exe",
-  "sha256": "ba8a4f62f4085ee4bf42f76cb4f8e19e747172416e8f4d6e24a99589d2944c2c"
+  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.1/EduDeskPro_Setup.exe",
+  "sha256": "7d76ae9c2db539f964e5fce22c3dd5bce8814898043bee057448163e7675f412"
 }
