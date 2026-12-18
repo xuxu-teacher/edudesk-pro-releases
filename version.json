@@ -1,11 +1,11 @@
 {
-  "version": "1.1.2",
+  "version": "1.1.3",
   "release_date": "2026-12-18",
   "changelog": [
-    "Bảng phân loại: thêm nút Xóa từng file và \"Xóa các file đã chọn\" cho tài liệu không dùng nữa (vào Thùng rác tạm, Hoàn tác được)",
-    "Thêm nút \"Mở file\" (Word/PDF) và mở thư mục trên từng dòng để kiểm tra tay",
-    "Hoàn tác lượt xóa ngay tại chỗ, không phải quét lại"
+    "Phân loại tự động chính xác hơn: đọc được file Word cũ (.doc), hiểu tên viết tắt kiểu 10-C4-B1, tuyển tập/đề ôn chương - số file phải kiểm tra tay giảm mạnh",
+    "Mục 'Cần kiểm tra tay' gom thành nhóm: Nhận gợi ý, Gán Khối/Chương/Bài cả nhóm, AI phân loại nhóm, Xóa nhóm",
+    "Nút 'AI phân loại tất cả' cho các file còn lại (gói Gemini miễn phí)"
   ],
-  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.2/EduDeskPro_Setup.exe",
-  "sha256": "3028438cb0b6949387104be4520c91a52ddb9801c10dc96caa186211426c379a"
+  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.3/EduDeskPro_Setup.exe",
+  "sha256": "9c3a5e0ffae5e0a6d595a8057bf0d27b604a5acd5a5ba343c31a37c9aa7b49d3"
 }
