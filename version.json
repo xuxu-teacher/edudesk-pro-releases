@@ -1,11 +1,11 @@
 {
-  "version": "1.1.3",
-  "release_date": "2026-12-18",
+  "version": "1.1.4",
+  "release_date": "2026-12-19",
   "changelog": [
-    "Phân loại tự động chính xác hơn: đọc được file Word cũ (.doc), hiểu tên viết tắt kiểu 10-C4-B1, tuyển tập/đề ôn chương - số file phải kiểm tra tay giảm mạnh",
-    "Mục 'Cần kiểm tra tay' gom thành nhóm: Nhận gợi ý, Gán Khối/Chương/Bài cả nhóm, AI phân loại nhóm, Xóa nhóm",
-    "Nút 'AI phân loại tất cả' cho các file còn lại (gói Gemini miễn phí)"
+    "Đặt tên file mới theo tiêu đề trong bài (không theo tên file gốc); nút '📖 Đọc tiêu đề' để xem trước tên mới",
+    "File lạc khối (vd file lớp 10 trong thư mục lớp 11) tự chuyển về đúng thư mục khối của nó",
+    "Tổng hợp bài tập và Đề theo ma trận nhận cả file PDF có chữ: tự cắt từng câu thành ảnh, giữ nguyên hình và công thức"
   ],
-  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.3/EduDeskPro_Setup.exe",
-  "sha256": "9c3a5e0ffae5e0a6d595a8057bf0d27b604a5acd5a5ba343c31a37c9aa7b49d3"
+  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.4/EduDeskPro_Setup.exe",
+  "sha256": "0833b72809650702738eb80bedfc71ef0387ccdb173dba3cf06816dec93e649c"
 }
