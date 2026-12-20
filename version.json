@@ -1,11 +1,11 @@
 {
-  "version": "1.1.4",
-  "release_date": "2026-12-19",
+  "version": "1.1.5",
+  "release_date": "2026-12-20",
   "changelog": [
-    "Đặt tên file mới theo tiêu đề trong bài (không theo tên file gốc); nút '📖 Đọc tiêu đề' để xem trước tên mới",
-    "File lạc khối (vd file lớp 10 trong thư mục lớp 11) tự chuyển về đúng thư mục khối của nó",
-    "Tổng hợp bài tập và Đề theo ma trận nhận cả file PDF có chữ: tự cắt từng câu thành ảnh, giữ nguyên hình và công thức"
+    "Phân loại tay: chọn Chương xong mới chọn Bài (nút ✓ Lưu để xếp cả chương); dòng vừa sửa không biến mất khỏi danh sách",
+    "Sắp xếp & đổi tên nhanh hơn: tiêu đề được đọc ngầm ngay sau khi phân loại (24 luồng)",
+    "Khi Áp dụng có thể bỏ đọc tiêu đề cho các file còn lại để đặt tên theo tên Bài, chạy gần như tức thì"
   ],
-  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.4/EduDeskPro_Setup.exe",
-  "sha256": "0833b72809650702738eb80bedfc71ef0387ccdb173dba3cf06816dec93e649c"
+  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.5/EduDeskPro_Setup.exe",
+  "sha256": "7648a17c3f6237a294322b779749a0863587cd5c9598ebb9a20bebe7d2873065"
 }
