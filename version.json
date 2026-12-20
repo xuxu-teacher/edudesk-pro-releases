@@ -1,11 +1,11 @@
 {
-  "version": "1.1.5",
-  "release_date": "2026-12-20",
+  "version": "1.1.6",
+  "release_date": "20/12/2026",
   "changelog": [
-    "Phân loại tay: chọn Chương xong mới chọn Bài (nút ✓ Lưu để xếp cả chương); dòng vừa sửa không biến mất khỏi danh sách",
-    "Sắp xếp & đổi tên nhanh hơn: tiêu đề được đọc ngầm ngay sau khi phân loại (24 luồng)",
-    "Khi Áp dụng có thể bỏ đọc tiêu đề cho các file còn lại để đặt tên theo tên Bài, chạy gần như tức thì"
+    "Sửa lỗi app đơ, máy chậm: bỏ đọc tiêu đề chạy ngầm tự động; chỉ đọc khi bấm 📖 Đọc tiêu đề (2 file một lúc, ưu tiên thấp, Tạm dừng được)",
+    "Áp dụng mặc định đặt tên theo tên Bài, không mở file nên chạy gần như tức thì",
+    "Giữ việc đang làm dở: gán tay, tên sửa tay, file bỏ tích được tự lưu; mở lại app bấm ▶ Tiếp tục làm"
   ],
-  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.5/EduDeskPro_Setup.exe",
-  "sha256": "7648a17c3f6237a294322b779749a0863587cd5c9598ebb9a20bebe7d2873065"
+  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.6/EduDeskPro_Setup.exe",
+  "sha256": "d326bbf784ea2d9839cc20fe0c1e63d9da0262e20cda81dd8d844f11f21e3d59"
 }
