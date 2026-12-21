@@ -1,11 +1,12 @@
 {
-  "version": "1.1.6",
-  "release_date": "20/12/2026",
+  "version": "1.1.7",
+  "release_date": "21/12/2026",
   "changelog": [
-    "Sửa lỗi app đơ, máy chậm: bỏ đọc tiêu đề chạy ngầm tự động; chỉ đọc khi bấm 📖 Đọc tiêu đề (2 file một lúc, ưu tiên thấp, Tạm dừng được)",
-    "Áp dụng mặc định đặt tên theo tên Bài, không mở file nên chạy gần như tức thì",
-    "Giữ việc đang làm dở: gán tay, tên sửa tay, file bỏ tích được tự lưu; mở lại app bấm ▶ Tiếp tục làm"
+    "Kho Đề & Ma Trận: thêm 📂 Nguồn tài liệu, chọn thư mục rồi tích một hoặc nhiều chương (quét chỉ theo tên file nên rất nhanh)",
+    "Phân loại đề theo loại: Giữa kì 1, Cuối kì 1, Giữa kì 2, Cuối kì 2, Thi thử, Cuối chương, Kiểm tra ngắn, Khảo sát, HSG",
+    "Nạp câu hỏi chạy ưu tiên thấp, mặc định 40 file mỗi lần, bỏ bản trùng; file đã nạp không mở lại",
+    "Nhập ma trận từ file Word/PDF để tự điền bảng; tùy chọn chỉ bốc câu từ nguồn đã chọn"
   ],
-  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.6/EduDeskPro_Setup.exe",
-  "sha256": "d326bbf784ea2d9839cc20fe0c1e63d9da0262e20cda81dd8d844f11f21e3d59"
+  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.7/EduDeskPro_Setup.exe",
+  "sha256": "4bb225d9aed75dee08ef962f7f47469b0c68096326fc535f3c96842ff917b76f"
 }
