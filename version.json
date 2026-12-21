@@ -1,12 +1,13 @@
 {
-  "version": "1.1.7",
+  "version": "1.1.8",
   "release_date": "21/12/2026",
   "changelog": [
-    "Kho Đề & Ma Trận: thêm 📂 Nguồn tài liệu, chọn thư mục rồi tích một hoặc nhiều chương (quét chỉ theo tên file nên rất nhanh)",
-    "Phân loại đề theo loại: Giữa kì 1, Cuối kì 1, Giữa kì 2, Cuối kì 2, Thi thử, Cuối chương, Kiểm tra ngắn, Khảo sát, HSG",
-    "Nạp câu hỏi chạy ưu tiên thấp, mặc định 40 file mỗi lần, bỏ bản trùng; file đã nạp không mở lại",
-    "Nhập ma trận từ file Word/PDF để tự điền bảng; tùy chọn chỉ bốc câu từ nguồn đã chọn"
+    "Nạp câu hỏi từ thư mục nguồn nhanh gấp khoảng 2,7 lần: đọc trước 3 file song song, bỏ qua file trùng nội dung",
+    "Mới: 🌙 Tự nạp dần khi máy rảnh (chỉ chạy khi thầy/cô rời máy ≥ 2 phút, đang cắm sạc; chạm chuột là dừng)",
+    "Mới: ⚡ Nạp đúng chỗ thiếu - chỉ mở file của chương ma trận còn thiếu câu, đủ là dừng",
+    "Sửa: ma trận có mức độ Biết/Hiểu/Vận dụng không còn bị báo thiếu câu; cột Kho không báo đủ giả",
+    "Sửa: câu đề lớp 12 bị gắn nhầm chuyên đề lớp 10/11 (bấm 🧠 Gắn chuyên đề một lần để gắn lại); chủ đề ma trận khớp đúng chương; phần Đúng-Sai theo dòng Tổng"
   ],
-  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.7/EduDeskPro_Setup.exe",
-  "sha256": "4bb225d9aed75dee08ef962f7f47469b0c68096326fc535f3c96842ff917b76f"
+  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.8/EduDeskPro_Setup.exe",
+  "sha256": "d1650a1e484c2255757dc42cf203ee7aa0d36748fe577396674d4174fb99d84a"
 }
