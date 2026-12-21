@@ -1,12 +1,12 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "release_date": "21/12/2026",
   "changelog": [
-    "Mới: tự đọc nội dung câu để đối chiếu với thư mục chương - file nằm sai chương/khối (vd lượng giác lớp 11 trong Chương I lớp 12) không bị bốc vào đề; xem và Khôi phục ở khung 'File nằm sai thư mục chương'",
-    "Bốc theo chương/khối bỏ qua đề tổng hợp nhiều chương (thi thử, tốt nghiệp, đề học kì)",
-    "Mới: xuất nhiều mã đề cùng lúc (101, 102...) theo cùng ma trận, các mã đề không trùng câu",
-    "Mới: danh mục 'Đề đã xuất' - mở đề/lời giải, chọn đề cũ, xóa vào Thùng rác để giảm dung lượng"
+    "Đọc ma trận chính xác hơn: nhận đúng từng Bài; đọc thêm file Excel (.xlsx/.xls), Word .doc, bảng đặc tả liệt kê từng câu, ô ghi '2TN', '1ĐS', '1-TLN'",
+    "Đọc thêm nhãn mức độ trong đề gốc ('Câu 2. [1]', '[Mức độ 2-Tên]') và ước lượng mức độ cho câu không ghi nhãn",
+    "Trả lời ngắn: chỉ lấy câu có đáp số, rải nhiều bài/nguồn/mức độ, không lấy câu gần giống nhau; câu Vận dụng (cao) lấy câu khó phân loại",
+    "Cảnh báo khi ma trận chưa chọn chương (tránh lẫn chương học kì sau như Xác suất)"
   ],
-  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.2.0/EduDeskPro_Setup.exe",
-  "sha256": "c25c1b5ad039a06d2d6b56c9737c8897aa7290d99464d9addc7fa77e2c9ce05d"
+  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.2.1/EduDeskPro_Setup.exe",
+  "sha256": "49a553ae48f7cab3b013823f93b77c7c6355b47343ea5cc82c438f5b67d1de7a"
 }
