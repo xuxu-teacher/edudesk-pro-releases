@@ -1,12 +1,12 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "release_date": "21/12/2026",
   "changelog": [
-    "Đọc ma trận chính xác hơn: nhận đúng từng Bài; đọc thêm file Excel (.xlsx/.xls), Word .doc, bảng đặc tả liệt kê từng câu, ô ghi '2TN', '1ĐS', '1-TLN'",
-    "Đọc thêm nhãn mức độ trong đề gốc ('Câu 2. [1]', '[Mức độ 2-Tên]') và ước lượng mức độ cho câu không ghi nhãn",
-    "Trả lời ngắn: chỉ lấy câu có đáp số, rải nhiều bài/nguồn/mức độ, không lấy câu gần giống nhau; câu Vận dụng (cao) lấy câu khó phân loại",
-    "Cảnh báo khi ma trận chưa chọn chương (tránh lẫn chương học kì sau như Xác suất)"
+    "Bắt buộc chọn Khối lớp trước khi nhập ma trận; chuyên đề và câu hỏi chỉ lấy trong chương trình khối đó",
+    "Thêm mục 'Chương trong đề': tích chương cần ra đề (nhập ma trận tự tích), dòng 'Mọi chuyên đề' chỉ lấy câu của chương đã tích",
+    "Bám sát ma trận: ưu tiên đúng bài + đúng mức độ; loại câu có nội dung thuộc chương/khối khác (gắn nhầm thư mục) và câu tách lỗi; không bao giờ lấy câu ngoài chương của dòng",
+    "Cảnh báo ghi rõ tên bài và từng dòng thiếu câu / lệch mức để nạp bổ sung"
   ],
-  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.2.1/EduDeskPro_Setup.exe",
-  "sha256": "49a553ae48f7cab3b013823f93b77c7c6355b47343ea5cc82c438f5b67d1de7a"
+  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.2.2/EduDeskPro_Setup.exe",
+  "sha256": "569f8119a01982085c19b8c97326fb441aff9a20d823e5c7f1e780f8038a2a27"
 }
