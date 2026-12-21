@@ -1,13 +1,13 @@
 {
-  "version": "1.1.8",
+  "version": "1.1.9",
   "release_date": "21/12/2026",
   "changelog": [
-    "Nạp câu hỏi từ thư mục nguồn nhanh gấp khoảng 2,7 lần: đọc trước 3 file song song, bỏ qua file trùng nội dung",
-    "Mới: 🌙 Tự nạp dần khi máy rảnh (chỉ chạy khi thầy/cô rời máy ≥ 2 phút, đang cắm sạc; chạm chuột là dừng)",
-    "Mới: ⚡ Nạp đúng chỗ thiếu - chỉ mở file của chương ma trận còn thiếu câu, đủ là dừng",
-    "Sửa: ma trận có mức độ Biết/Hiểu/Vận dụng không còn bị báo thiếu câu; cột Kho không báo đủ giả",
-    "Sửa: câu đề lớp 12 bị gắn nhầm chuyên đề lớp 10/11 (bấm 🧠 Gắn chuyên đề một lần để gắn lại); chủ đề ma trận khớp đúng chương; phần Đúng-Sai theo dòng Tổng"
+    "Mới: xuất 2 file - Đề chỉ gạch chân ký hiệu phương án đúng, và Đề kèm lời giải ngay dưới từng câu + bảng đáp án",
+    "Mới: ô Khối khi ra đề (tự chọn theo ma trận) - không còn lẫn câu lớp khác; đọc được ma trận PDF kiểu 'TRẮC NGHIỆM (9,0 điểm)'",
+    "Đề xuất ra không còn thông tin người soạn: bỏ đầu/chân trang, Zalo/SĐT, GVSB/GVPB, nhãn [MĐ], tên tác giả trong file",
+    "Bốc câu rải đều nhiều nguồn, không lấy 2 câu trùng nội dung; ưu tiên câu có đáp án",
+    "Sửa: câu A/B/C/D cách nhau bằng Tab bị nhận nhầm là Trả lời ngắn (tự sửa câu đã nạp); lấy thêm đáp án từ chữ gạch chân/tô màu; nút Tự nạp dần khi máy rảnh luôn hiện; Word báo file hỏng khi ảnh trùng tên"
   ],
-  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.8/EduDeskPro_Setup.exe",
-  "sha256": "d1650a1e484c2255757dc42cf203ee7aa0d36748fe577396674d4174fb99d84a"
+  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.9/EduDeskPro_Setup.exe",
+  "sha256": "9b0dec185382402b62d11840efbd94b263b8eeb202a04ec0d22b2c30a3422c43"
 }
