@@ -1,13 +1,12 @@
 {
-  "version": "1.1.9",
+  "version": "1.2.0",
   "release_date": "21/12/2026",
   "changelog": [
-    "Mới: xuất 2 file - Đề chỉ gạch chân ký hiệu phương án đúng, và Đề kèm lời giải ngay dưới từng câu + bảng đáp án",
-    "Mới: ô Khối khi ra đề (tự chọn theo ma trận) - không còn lẫn câu lớp khác; đọc được ma trận PDF kiểu 'TRẮC NGHIỆM (9,0 điểm)'",
-    "Đề xuất ra không còn thông tin người soạn: bỏ đầu/chân trang, Zalo/SĐT, GVSB/GVPB, nhãn [MĐ], tên tác giả trong file",
-    "Bốc câu rải đều nhiều nguồn, không lấy 2 câu trùng nội dung; ưu tiên câu có đáp án",
-    "Sửa: câu A/B/C/D cách nhau bằng Tab bị nhận nhầm là Trả lời ngắn (tự sửa câu đã nạp); lấy thêm đáp án từ chữ gạch chân/tô màu; nút Tự nạp dần khi máy rảnh luôn hiện; Word báo file hỏng khi ảnh trùng tên"
+    "Mới: tự đọc nội dung câu để đối chiếu với thư mục chương - file nằm sai chương/khối (vd lượng giác lớp 11 trong Chương I lớp 12) không bị bốc vào đề; xem và Khôi phục ở khung 'File nằm sai thư mục chương'",
+    "Bốc theo chương/khối bỏ qua đề tổng hợp nhiều chương (thi thử, tốt nghiệp, đề học kì)",
+    "Mới: xuất nhiều mã đề cùng lúc (101, 102...) theo cùng ma trận, các mã đề không trùng câu",
+    "Mới: danh mục 'Đề đã xuất' - mở đề/lời giải, chọn đề cũ, xóa vào Thùng rác để giảm dung lượng"
   ],
-  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.1.9/EduDeskPro_Setup.exe",
-  "sha256": "9b0dec185382402b62d11840efbd94b263b8eeb202a04ec0d22b2c30a3422c43"
+  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.2.0/EduDeskPro_Setup.exe",
+  "sha256": "c25c1b5ad039a06d2d6b56c9737c8897aa7290d99464d9addc7fa77e2c9ce05d"
 }
