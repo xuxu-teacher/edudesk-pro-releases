@@ -1,13 +1,13 @@
 {
-  "version": "1.2.3",
-  "release_date": "22/12/2026",
+  "version": "1.2.4",
+  "release_date": "23/12/2026",
   "changelog": [
-    "Kho đề mỗi khối gồm 6 thư mục: GK1, CK1, GK2, CK2, Đề thi thử (chung với khảo sát chất lượng) và Đề HSG; đề khác về đúng Bài hoặc Ôn tập chương",
-    "Luật phân loại chặt: chỉ đổi khối khi tên/tiêu đề có từ khóa của khối khác; file chưa đủ căn cứ hoặc không phải môn Toán được giữ nguyên chỗ (bộ lọc '📦 Giữ nguyên chỗ')",
-    "Hết báo nhầm hàng nghìn file 'sai chương/bài' trong thư mục đề tổng hợp; 'khảo sát hàm số', 'tập minh họa', 'chủ đề thực tế' không còn bị hiểu là đề",
-    "File lạc khối được chuyển thẳng vào đúng kho của khối đó; chọn tay được thư mục đề GK1/CK1/GK2/CK2/Thi thử/HSG",
-    "Nhập được ma trận đề dạng chung chung (chỉ ghi chủ đề và số câu)"
+    "Kho Đề & Ma Trận: nút 🎲 Bốc thử & xem để xem trước các câu hệ thống bốc theo ma trận trước khi xuất",
+    "Thay từng câu khác cùng dòng ma trận, không trùng câu đã có",
+    "Báo câu lấy nhầm khối hoặc nằm sai thư mục; nút chuyển file nguồn về đúng khối, đúng chương (hoàn tác được)",
+    "Khi xuất, mã đề đầu tiên dùng đúng các câu đã duyệt trong phần xem trước",
+    "Bốc đề nhanh hơn nhiều (khoảng 2–10 giây)"
   ],
-  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.2.3/EduDeskPro_Setup.exe",
-  "sha256": "42e5db60951cc4e4092042dd8462ea0b30c81b74668d721dd53cd7ba89b4ceb1"
+  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.2.4/EduDeskPro_Setup.exe",
+  "sha256": "cc2a153a68af9d0732d52dafdd8d8e87246273dcd33b7856ebf4903047d8e422"
 }
