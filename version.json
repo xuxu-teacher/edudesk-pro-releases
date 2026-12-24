@@ -1,13 +1,13 @@
 {
-  "version": "1.2.4",
-  "release_date": "23/12/2026",
+  "version": "1.2.5",
+  "release_date": "24/12/2026",
   "changelog": [
-    "Kho Đề & Ma Trận: nút 🎲 Bốc thử & xem để xem trước các câu hệ thống bốc theo ma trận trước khi xuất",
-    "Thay từng câu khác cùng dòng ma trận, không trùng câu đã có",
-    "Báo câu lấy nhầm khối hoặc nằm sai thư mục; nút chuyển file nguồn về đúng khối, đúng chương (hoàn tác được)",
-    "Khi xuất, mã đề đầu tiên dùng đúng các câu đã duyệt trong phần xem trước",
-    "Bốc đề nhanh hơn nhiều (khoảng 2–10 giây)"
+    "Bốc thử & xem: hiện đủ nội dung câu như trong file Word (công thức, hình, bảng, các phương án)",
+    "Nút chuyển chuyên đề: chọn lại lần lượt khối, chương, bài; file vào đúng thư mục, đổi mã trong tên, hoàn tác được",
+    "Đề bốc theo ma trận không còn lẫn câu của khối khác; bốc thử trên kho lớn nhanh hơn nhiều (lần đầu mở app chạy ngầm khoảng 1,5 phút để tăng tốc kho)",
+    "Kho Đề khớp 6 mục đề thi GK1, CK1, GK2, CK2, Đề thi thử (gộp khảo sát), Đề HSG; danh sách chuyên đề nhóm theo từng lớp",
+    "Dọn Dẹp & Dọn Ảnh: xếp đúng 'bài tập cuối chương 7.2', không nhầm hàm số bậc ba sang lớp 10, hết báo lỗi vô cớ với file .tmp"
   ],
-  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.2.4/EduDeskPro_Setup.exe",
-  "sha256": "cc2a153a68af9d0732d52dafdd8d8e87246273dcd33b7856ebf4903047d8e422"
+  "download_url": "https://github.com/xuxu-teacher/edudesk-pro-releases/releases/download/v1.2.5/EduDeskPro_Setup.exe",
+  "sha256": "3574572464203346cd6e401554e054887a7d067a138958667e3876663d1ef2bd"
 }
